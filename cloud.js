@@ -44,7 +44,8 @@ async function main() {
       await A.signInWithEmailAndPassword(auth,$("login-email").value.trim(),$("login-password").value);
     } catch(error) {
       $("login-password").value = "";
-      note({"auth/too-many-requests":"여러 번 틀려 잠시 막혔습니다. 몇 분 뒤 다시 시도해 주세요.","auth/network-request-failed":"인터넷 연결을 확인해 주세요."}[error.code]||"이메일 또는 비밀번호가 맞지 않습니다.");
+      note({"auth/too-many-requests":"여러 번 틀려 잠시 막혔습니다. 몇 분 뒤 다시 시도해 주세요.","auth/network-request-failed":"인터넷 연결을 확인해 주세요.",
+        "auth/invalid-credential":"이메일 또는 비밀번호가 맞지 않습니다.","auth/wrong-password":"이메일 또는 비밀번호가 맞지 않습니다.","auth/user-not-found":"이메일 또는 비밀번호가 맞지 않습니다.","auth/invalid-email":"이메일 주소 형식을 확인해 주세요."}[error.code]||"로그인하지 못했습니다. 오류: "+(error.code||"알 수 없음"));
     } finally { $("login-submit").disabled = false; }
   });
   $("login-reset").addEventListener("click",async()=>{
