@@ -1,0 +1,6 @@
+#login{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;overflow:auto;background:linear-gradient(#0f172ad9,#0f172ab3),url(landscape.webp) center/cover,#0f172a}
+#login form{display:grid;gap:14px;width:min(400px,100%);padding:30px 26px;border-radius:20px;background:#fff;box-shadow:0 30px 80px #02061780}
+#login h1{margin:0;font-size:1.9rem;font-weight:800;letter-spacing:-.04em}#login p{margin:0;color:var(--sub)}
+#login label{display:grid;gap:5px;font-weight:600;font-size:.94rem}#login label input{font-weight:400;font-size:1rem}
+#login .keep{display:flex;align-items:center;font-weight:500}#login .primary{min-height:48px}
+#logout{position:fixed;left:16px;bottom:16px;z-index:9;box-shadow:0 4px 14px #0f172a26}
